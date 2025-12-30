@@ -1,0 +1,8 @@
+# Netlify configuration
+[build]
+  publish = "."
+
+[[redirects]]
+  from = "/"
+  to = "/snake-game.html"
+  status = 200
